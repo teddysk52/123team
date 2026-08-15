@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">OneTwoThree — one idea, two days, three people</title>
+<meta name="description" data-i18n="meta.desc" content="OneTwoThree — three people from Czechia building products under pressure. Hackathons are where we compete, startups are where we keep going.">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://123team.cz/">
+<meta property="og:title" content="OneTwoThree">
+<meta property="og:description" content="One idea. Two days. Three people. 18 hackathons, 14 awards.">
+<meta property="og:image" content="https://123team.cz/images/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..900;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="OneTwoThree — home">
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <g stroke-linecap="round" stroke-width="19" fill="none">
+          <line x1="50" y1="35"   x2="50"   y2="10" stroke="#FF009E"/>
+          <line x1="37" y1="57.5" x2="15.4" y2="70" stroke="#1B2B7A"/>
+          <line x1="63" y1="57.5" x2="84.6" y2="70" stroke="#7B4FE0"/>
+        </g>
+      </svg>
+      <span class="brand__name"><b>One</b><b>Two</b><b>Three</b></span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#team" data-i18n="nav.team">Team</a>
+      <a href="#builds" data-i18n="nav.builds">Builds</a>
+      <a href="#wins" data-i18n="nav.wins">Wins</a>
+      <a href="#photos" data-i18n="nav.photos">Photos</a>
+      <a href="#events" data-i18n="nav.events">Events</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header__right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang__btn is-on" data-lang="en">EN</button>
+        <span class="lang__sep"></span>
+        <button type="button" class="lang__btn" data-lang="cs">CZ</button>
+      </div>
+      <button class="theme" type="button" id="themeBtn" aria-label="Switch theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5"/>
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5"/>
+        </svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/>
+        </svg>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobilenav" id="mobileNav" hidden>
+    <a href="#team" data-i18n="nav.team">Team</a>
+    <a href="#builds" data-i18n="nav.builds">Builds</a>
+    <a href="#wins" data-i18n="nav.wins">Wins</a>
+    <a href="#photos" data-i18n="nav.photos">Photos</a>
+    <a href="#events" data-i18n="nav.events">Events</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      <p class="est">EST. 2025</p>
+      <h1 class="hero__title">
+        <span class="line"><span data-i18n="hero.l1">One idea.</span></span>
+        <span class="line"><span data-i18n="hero.l2">Two days.</span></span>
+        <span class="line"><span class="grad" data-i18n="hero.l3">Three people.</span></span>
+      </h1>
+
+      <p class="hero__lead reveal" data-d="2" data-i18n="hero.lead">
+        Three people from Czechia building products under pressure. Hackathons are where we compete — startups are where we keep going.
+      </p>
+
+      <div class="hero__cta reveal" data-d="3">
+        <a class="btn btn--solid" href="#builds" data-i18n="hero.cta1">See what we built</a>
+        <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta2">Invite us</a>
+      </div>
+    </div>
+
+    <div class="hero__mark" aria-hidden="true">
+      <svg viewBox="0 0 100 100" class="bigmark">
+        <g stroke-linecap="round" stroke-width="17" fill="none">
+          <line x1="50" y1="35" x2="50" y2="10" stroke="#FF009E"/>
+          <line x1="37" y1="57.5" x2="15.4" y2="70" stroke="#1B2B7A"/>
+          <line x1="63" y1="57.5" x2="84.6" y2="70" stroke="#7B4FE0"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__row">
+    <div class="ticker__set">
+      <span>WebRace</span><i></i><span>Catapulso</span><i></i><span>Hack Košice</span><i></i>
+      <span>ETH Prague</span><i></i><span>Cloudflight</span><i></i><span>Digital Skills Cup</span><i></i>
+      <span>Co-Hackathon</span><i></i><span>PrintHack</span><i></i><span>Startupuj</span><i></i>
+      <span>Mobility Hackathon</span><i></i><span>AI Creative Combat</span><i></i><span>Cassini Wrocław</span><i></i>
+      <span>GreenHack</span><i></i><span>Aimtec</span><i></i><span>HackujStat</span><i></i>
+    </div>
+    <div class="ticker__set">
+      <span>WebRace</span><i></i><span>Catapulso</span><i></i><span>Hack Košice</span><i></i>
+      <span>ETH Prague</span><i></i><span>Cloudflight</span><i></i><span>Digital Skills Cup</span><i></i>
+      <span>Co-Hackathon</span><i></i><span>PrintHack</span><i></i><span>Startupuj</span><i></i>
+      <span>Mobility Hackathon</span><i></i><span>AI Creative Combat</span><i></i><span>Cassini Wrocław</span><i></i>
+      <span>GreenHack</span><i></i><span>Aimtec</span><i></i><span>HackujStat</span><i></i>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CORE TEAM ============ -->
+<section class="section" id="team">
+  <div class="wrap">
+    <p class="label reveal" data-i18n="team.label">Core team</p>
+
+    <div class="team">
+
+      <article class="person reveal">
+        <button class="person__photo" type="button" aria-label="Flip photo">
+          <img src="images/ivan.jpg" alt="Ivan" loading="lazy" width="1280" height="853">
+          <span class="person__flip" aria-hidden="true">↔</span>
+        </button>
+        <div class="person__body">
+          <span class="person__num" style="--c:var(--pink)">01</span>
+          <h3>Ivan</h3>
+          <p class="person__role" style="--c:var(--pink)" data-i18n="team.r1">Hustler</p>
+          <p class="person__desc" data-i18n="team.d1">Turns chaos into a pitch, keeps the clock moving and makes sure we actually ship.</p>
+          <p class="person__links">
+            <a class="lnk lnk--ig" href="https://instagram.com/teddysk52" target="_blank" rel="noopener">@teddysk52</a>
+            <a class="lnk lnk--web" href="https://ivanalipov.me" target="_blank" rel="noopener">ivanalipov.me</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="person reveal" data-d="1">
+        <button class="person__photo" type="button" aria-label="Flip photo">
+          <img src="images/zdenek.jpg" alt="Zdeněk" loading="lazy" width="1280" height="853">
+          <span class="person__flip" aria-hidden="true">↔</span>
+        </button>
+        <div class="person__body">
+          <span class="person__num" style="--c:var(--navy)">02</span>
+          <h3>Zdeněk</h3>
+          <p class="person__role" style="--c:var(--navy)" data-i18n="team.r2">Hipster</p>
+          <p class="person__desc" data-i18n="team.d2">Designs it so people want to touch it before they even know what it does.</p>
+          <p class="person__links">
+            <a class="lnk lnk--ig" href="https://instagram.com/hikky.z" target="_blank" rel="noopener">@hikky.z</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="person reveal" data-d="2">
+        <button class="person__photo" type="button" aria-label="Flip photo">
+          <img src="images/yana.jpg" alt="Yana" loading="lazy" width="1280" height="853">
+          <span class="person__flip" aria-hidden="true">↔</span>
+        </button>
+        <div class="person__body">
+          <span class="person__num" style="--c:var(--purple)">03</span>
+          <h3>Yana</h3>
+          <p class="person__role" style="--c:var(--purple)" data-i18n="team.r3">Hacker</p>
+          <p class="person__desc" data-i18n="team.d3">Makes the demo work five minutes before the pitch.</p>
+          <p class="person__links">
+            <a class="lnk lnk--ig" href="https://instagram.com/yenuoqe" target="_blank" rel="noopener">@yenuoqe</a>
+            <a class="lnk lnk--web" href="https://yanakutyshenko.cz" target="_blank" rel="noopener">yanakutyshenko.cz</a>
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <!-- extended crew -->
+    <p class="label label--crew reveal" data-i18n="crew.label">People we build with</p>
+
+    <div class="crew">
+      <article class="person person--core reveal">
+        <div class="person__photo person__photo--single">
+          <img src="images/josef.jpg" alt="Josef Beheňský" loading="lazy" width="1254" height="1254" style="object-position:50% 10%">
+        </div>
+        <div class="person__body">
+          <span class="person__num person__num--plus">+</span>
+          <h3>Josef</h3>
+          <p class="person__role person__role--grad" data-i18n="team.r4">Pitch &amp; Story</p>
+          <p class="person__desc" data-i18n="team.d4">Brainstorms the idea, then pitches it so the jury remembers it.</p>
+          <p class="person__links">
+            <a class="lnk lnk--ig" href="https://instagram.com/josef_behensky" target="_blank" rel="noopener">@josef_behensky</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="person person--core reveal" data-d="1">
+        <div class="person__photo person__photo--single">
+          <img src="images/adam.jpg" alt="Adam Hojer" loading="lazy" width="1024" height="1280">
+        </div>
+        <div class="person__body">
+          <span class="person__num person__num--plus">+</span>
+          <h3>Adam</h3>
+          <p class="person__role person__role--grad" data-i18n="team.r5">Tech &amp; Pitch</p>
+          <p class="person__desc" data-i18n="team.d5">Brainstorms hard, builds the tech, then presents it like it was easy.</p>
+          <p class="person__links">
+            <a class="lnk lnk--ig" href="https://instagram.com/adam_hojer" target="_blank" rel="noopener">@adam_hojer</a>
+            <a class="lnk lnk--web" href="https://adamhojer.cz" target="_blank" rel="noopener">adamhojer.cz</a>
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILDS ============ -->
+<section class="section" id="builds">
+  <div class="wrap">
+    <h2 class="h2 reveal" data-i18n="builds.title">Selected builds.</h2>
+
+    <div class="builds">
+
+      <a class="build reveal" style="--c:var(--pink)" href="https://safelight.cz" target="_blank" rel="noopener">
+        <span class="build__no">BUILD 01</span>
+        <h3 class="build__name">Safelight</h3>
+        <p class="build__desc" data-i18n="b.d1">Finds the best-lit way home — Dijkstra over open street-lighting data.</p>
+        <span class="build__tags"><i>Open data</i><i>Algorithm</i><i>Web</i></span>
+        <span class="build__go">safelight.cz</span>
+      </a>
+
+      <a class="build reveal" data-d="1" style="--c:var(--purple)" href="https://ivanalipov.me" target="_blank" rel="noopener">
+        <span class="build__no">BUILD 02</span>
+        <h3 class="build__name">STREDNI.AI</h3>
+        <p class="build__desc" data-i18n="b.d2">Helps Czech students pick the right school. Pitched at Startupuj — 3rd place.</p>
+        <span class="build__tags"><i>AI</i><i>Product</i><i>Pitch</i></span>
+        <span class="build__go" data-i18n="b.more">More on Ivan's site</span>
+      </a>
+
+      <a class="build reveal" style="--c:var(--navy)" href="https://printhack.netlify.app/" target="_blank" rel="noopener">
+        <span class="build__no">BUILD 03</span>
+        <h3 class="build__name">3D Trophy</h3>
+        <p class="build__desc" data-i18n="b.d3">A trophy you configure in the browser and 3D-print. Built at PrintHack.</p>
+        <span class="build__tags"><i>3D</i><i>Web</i></span>
+        <span class="build__go">printhack.netlify.app</span>
+      </a>
+
+      <a class="build reveal" data-d="1" style="--c:var(--pink)" href="https://underfined.fun" target="_blank" rel="noopener">
+        <span class="build__no">BUILD 04</span>
+        <h3 class="build__name">Underfined</h3>
+        <p class="build__desc" data-i18n="b.d4">A game built in Godot, playable in the browser.</p>
+        <span class="build__tags"><i>Godot</i><i>Game</i></span>
+        <span class="build__go">underfined.fun</span>
+      </a>
+
+      <a class="build reveal" data-d="2" style="--c:var(--purple)" href="https://teddysk52.itch.io/babug" target="_blank" rel="noopener">
+        <span class="build__no">BUILD 05</span>
+        <h3 class="build__name">Babug</h3>
+        <p class="build__desc" data-i18n="b.d5">Another Godot game, shipped on itch.io.</p>
+        <span class="build__tags"><i>Godot</i><i>Game</i></span>
+        <span class="build__go">itch.io</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WINS ============ -->
+<section class="section" id="wins">
+  <div class="wrap">
+    <div class="wins__head">
+      <h2 class="h2 reveal">
+        <span class="count" data-to="18">18</span> <span data-i18n="wins.t1">hackathons.</span><br>
+        <span class="grad"><span class="count" data-to="14">14</span> <span data-i18n="wins.t2">awards.</span></span>
+      </h2>
+
+      <ul class="medals reveal" data-d="1">
+        <li><span class="medals__ico">🥇</span>5</li>
+        <li><span class="medals__ico">🥈</span>1</li>
+        <li><span class="medals__ico">🥉</span>5</li>
+        <li><span class="medals__ico">🏅</span>3</li>
+      </ul>
+    </div>
+
+    <ol class="wins reveal" data-d="1" id="winList">
+      <li class="win win--g">
+        <span class="win__medal">🥇</span>
+        <span class="win__name">WebRace</span>
+        <span class="win__place" data-i18n="wins.p1">1st place</span>
+      </li>
+      <li class="win win--g">
+        <span class="win__medal">🥇</span>
+        <span class="win__name">Catapulso</span>
+        <span class="win__place" data-i18n="wins.p1">1st place</span>
+      </li>
+      <li class="win win--g">
+        <span class="win__medal">🥇</span>
+        <span class="win__name">G+SOŠ Rokycany Hackathon</span>
+        <span class="win__place" data-i18n="wins.p1">1st place</span>
+      </li>
+      <li class="win win--g">
+        <span class="win__medal">🥇</span>
+        <span class="win__name" data-i18n="wins.n4">Open Data Hackathon — Pilsen Region</span>
+        <span class="win__place" data-i18n="wins.p1">1st place</span>
+      </li>
+      <li class="win win--g">
+        <span class="win__medal">🥇</span>
+        <span class="win__name">Digital Skills Cup 2026 WF<em data-i18n="wins.a4">Two categories — gold and bronze</em></span>
+        <span class="win__place" data-i18n="wins.p13">1st &amp; 3rd place</span>
+      </li>
+      <li class="win win--x">
+        <span class="win__medal">🏅</span>
+        <span class="win__name">Hack Košice 🇸🇰<em data-i18n="wins.a2">Best Gemini API usage</em></span>
+        <span class="win__place" data-i18n="wins.p4">Special award</span>
+      </li>
+
+      <li class="win win--s win--more">
+        <span class="win__medal">🥈</span>
+        <span class="win__name">Cloudflight Coding Contest</span>
+        <span class="win__place" data-i18n="wins.p2">2nd place</span>
+      </li>
+      <li class="win win--b win--more">
+        <span class="win__medal">🥉</span>
+        <span class="win__name">PrintHack</span>
+        <span class="win__place" data-i18n="wins.p3">3rd place</span>
+      </li>
+      <li class="win win--b win--more">
+        <span class="win__medal">🥉</span>
+        <span class="win__name">AI Creative Combat I</span>
+        <span class="win__place" data-i18n="wins.p3">3rd place</span>
+      </li>
+      <li class="win win--b win--more">
+        <span class="win__medal">🥉</span>
+        <span class="win__name" data-i18n="wins.n9">Startupuj — Final</span>
+        <span class="win__place" data-i18n="wins.p3">3rd place</span>
+      </li>
+      <li class="win win--b win--more">
+        <span class="win__medal">🥉</span>
+        <span class="win__name">Mobility Hackathon</span>
+        <span class="win__place" data-i18n="wins.p3">3rd place</span>
+      </li>
+      <li class="win win--x win--more">
+        <span class="win__medal">🏅</span>
+        <span class="win__name">Co-Hackathon<em data-i18n="wins.a1">Best technical implementation</em></span>
+        <span class="win__place" data-i18n="wins.p4">Special award</span>
+      </li>
+      <li class="win win--x win--more">
+        <span class="win__medal">🏅</span>
+        <span class="win__name">ETH Prague<em data-i18n="wins.a3">Best hardware usage</em></span>
+        <span class="win__place" data-i18n="wins.p4">Special award</span>
+      </li>
+    </ol>
+
+    <button class="more reveal" type="button" id="winToggle" aria-expanded="false" aria-controls="winList">
+      <span data-i18n="wins.all">View all 13 awards</span>
+      <span class="more__ico" aria-hidden="true">↓</span>
+    </button>
+  </div>
+</section>
+
+<!-- ============ PHOTOS ============ -->
+<section class="section section--tight" id="photos">
+  <div class="wrap">
+    <div class="shots">
+
+      <button class="shot reveal" type="button" data-src="images/gallery/catapulso-1.jpg">
+        <img src="images/gallery/catapulso-1.jpg" alt="Catapulso" loading="lazy" width="1600" height="1066">
+        <span class="shot__cap"><b>Catapulso</b><i data-i18n="g.p1">1st place</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/kosice-1.jpg">
+        <img src="images/gallery/kosice-1.jpg" alt="Hack Košice" loading="lazy" width="1600" height="1065">
+        <span class="shot__cap"><b>Hack Košice 🇸🇰</b><i data-i18n="g.p4">Special award</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/mobility-2.jpg">
+        <img src="images/gallery/mobility-2.jpg" alt="Mobility Hackathon" loading="lazy" width="1200" height="1600">
+        <span class="shot__cap"><b>Mobility Hackathon</b><i data-i18n="g.p3">3rd place</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/webrace.jpg">
+        <img src="images/gallery/webrace.jpg" alt="WebRace" loading="lazy" width="1600" height="1204">
+        <span class="shot__cap"><b>WebRace</b><i data-i18n="g.p1">1st place</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/catapulso-2.jpg">
+        <img src="images/gallery/catapulso-2.jpg" alt="Catapulso trophy" loading="lazy" width="1200" height="1600">
+        <span class="shot__cap"><b>Catapulso</b><i data-i18n="g.trophy">The trophy</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/startupuj-1.jpg">
+        <img src="images/gallery/startupuj-1.jpg" alt="Startupuj" loading="lazy" width="1600" height="1066">
+        <span class="shot__cap"><b>Startupuj</b><i data-i18n="g.p3">3rd place</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/kosice-2.jpg">
+        <img src="images/gallery/kosice-2.jpg" alt="Hack Košice jury" loading="lazy" width="1600" height="1065">
+        <span class="shot__cap"><b>Hack Košice 🇸🇰</b><i data-i18n="g.jury">Pitching to the jury</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/startupuj-2.jpg">
+        <img src="images/gallery/startupuj-2.jpg" alt="STREDNI.AI pitch" loading="lazy" width="1600" height="1204">
+        <span class="shot__cap"><b>STREDNI.AI</b><i data-i18n="g.pitch">Startupuj · pitch</i></span>
+      </button>
+
+      <button class="shot reveal" type="button" data-src="images/gallery/mobility-1.jpg">
+        <img src="images/gallery/mobility-1.jpg" alt="Mobility Hackathon stage" loading="lazy" width="1600" height="1065">
+        <span class="shot__cap"><b>Mobility Hackathon</b><i data-i18n="g.stage">On stage</i></span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section class="section" id="events">
+  <div class="wrap">
+    <h2 class="h2 reveal" data-i18n="ev.title">Where to find us next.</h2>
+    <ol class="events reveal" data-d="1" id="eventList"></ol>
+    <div class="cal reveal" data-d="1" id="cal"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section cta" id="contact">
+  <div class="wrap cta__inner">
+    <h2 class="h2 reveal" data-i18n="cta.title">Got a hackathon, a startup<br>or a slightly stupid idea?</h2>
+    <div class="hero__cta reveal" data-d="1">
+      <a class="btn btn--solid" href="https://ig.me/m/123team.cz" target="_blank" rel="noopener" data-i18n="cta.btn1">Invite the team</a>
+      <a class="btn btn--ghost" href="https://instagram.com/123team.cz" target="_blank" rel="noopener" data-i18n="cta.btn2">Follow on Instagram</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <a class="brand" href="#top" aria-label="OneTwoThree">
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <g stroke-linecap="round" stroke-width="19" fill="none">
+          <line x1="50" y1="35" x2="50" y2="10" stroke="#FF009E"/>
+          <line x1="37" y1="57.5" x2="15.4" y2="70" stroke="#1B2B7A"/>
+          <line x1="63" y1="57.5" x2="84.6" y2="70" stroke="#7B4FE0"/>
+        </g>
+      </svg>
+      <span class="brand__name"><b>One</b><b>Two</b><b>Three</b></span>
+    </a>
+    <p class="footer__meta">
+      <span>EST. 2025</span> ·
+      <span data-i18n="footer.made">Made in Czechia</span> ·
+      <a href="https://instagram.com/123team.cz" target="_blank" rel="noopener">Instagram</a> ·
+      <span>© <span id="year">2026</span> OneTwoThree</span>
+    </p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" hidden>
+  <button class="lb__close" type="button" aria-label="Close">✕</button>
+  <button class="lb__nav lb__nav--prev" type="button" aria-label="Previous">‹</button>
+  <button class="lb__nav lb__nav--next" type="button" aria-label="Next">›</button>
+  <figure class="lb__figure">
+    <img class="lb__img" src="" alt="">
+    <figcaption class="lb__cap"></figcaption>
+  </figure>
+</div>
+
+<script src="main.js?v=5"></script>
+</body>
+</html>
